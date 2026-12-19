@@ -1,26 +1,22 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MGS-Daniil/MGS-Daniil/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MGS-Daniil/MGS-Daniil/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/MGS-Daniil/MGS-Daniil/output/github-snake.svg" />
-</picture>
+# themaster2009sf
 
+> Сервера · приложения · моды
 
----
-<p></p>
-<p>Основной сайт</p>
-<a href="https://www.plazmocraft.ru/" target="_blank">https://www.plazmocraft.ru/</a>
+[🌐 Главная](https://themaster2009sf.ru/) ·
+[💬 Discord](https://discord.gg/DcTwqgXCT) ·
+[📦 Все проекты](https://themaster2009sf.ru/projects/)
 
 ---
 
-<p>Wiki</p>
-<a href="https://wiki.plazmocraft.ru/" target="_blank">https://wiki.plazmocraft.ru/</a>
+## Проекты
+
+| Проект | Описание |
+|---|---|
+| [No Mercy Zone](https://hl2dm.themaster2009sf.ru/) | Сервер Half-Life 2: Deathmatch |
+| [mimifetch](https://mimifetch.themaster2009sf.ru/) | Системная информация в терминале |
+| [SSTV-приёмник](https://sstv.themaster2009sf.ru/) | Декодер SSTV прямо в браузере |
+| [GoodNight](https://themaster2009sf.ru/goodnight/) | Minecraft-проект с атмосферой хоррора |
+| [PlazmoVPN](https://themaster2009sf.ru/projects/) | VPN для Android, Windows и Linux |
+| [CMC Launcher](https://themaster2009sf.ru/projects/) | Minecraft-лаунчер |
 
 ---
-
-<p>Файловый хранилище</p>
-<a href="https://file.plazmocraft.ru/" target="_blank">https://file.plazmocraft.ru/</a>
-
----
-
-<p>Git репозитории</p>
-<a href="https://git.plazmocraft.ru/" target="_blank">https://git.plazmocraft.ru/</a>
